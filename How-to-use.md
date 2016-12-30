@@ -1,3 +1,3 @@
 #How to use
 
-In this section, you can find our documentation on how to use the tools we integrated in the app.
+In this section, you can find my documentation on how to use the tools I integrated in the app.
