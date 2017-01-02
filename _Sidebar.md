@@ -2,7 +2,7 @@
 * [Installation](https://github.com/ngdo-pro/food_and_you/wiki/Installation)
 * [Database](https://github.com/ngdo-pro/food_and_you/wiki/Database)
     * [Fields Composition](https://github.com/ngdo/food_and_you/wiki/Fields-composition)
-    * [Tables Relationships](https://github.com/ngdo/food_and_you/wiki/Tables-Relationships)
+    * [Tables Relationships](https://github.com/ngdo/food_and_you/wiki/Tables-relationships)
 * [How To Use](https://github.com/ngdo-pro/food_and_you/wiki/How-to-use)  
     * [Bower](https://github.com/ngdo-pro/food_and_you/wiki/Bower)
     * [Gulp](https://github.com/ngdo-pro/food_and_you/wiki/Gulp)
