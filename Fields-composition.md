@@ -25,6 +25,9 @@ field needs to be an email**))
 4. **Price** 
     + **value**
     
+5. **Product**
+    + **name**
+    
 5. **City**
     + **name**
     + **postalCode**

@@ -34,6 +34,12 @@
     + manyToOne with **User** (user, a user can pay multiple times, for different products)
     + manyToOne with **Baptem** (baptem, a baptem can have multiple payment if there are multiple baptised)
     + oneToOne with **Transaction** (transaction-socgenactif, a transaction can have only one payment)
+
++ **Price**
+    + manyToOne with **Product** (product, a product can have different prices)
+    
++ **Product**
+    + oneToMany with **Price** (price, many prices can be affected to the same product)
     
 + **BlogCategory**
     + oneToMany with **BlogPost** (post, many post can belong to a same category)
