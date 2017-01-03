@@ -65,6 +65,7 @@ field needs to be an email**))
     
 10. **ServiceOpeningException**
     + **date**
+    + **status** (boolean to state if it's an exceptionnal opening or closing)
 
 11. **Media**
     + **name**
