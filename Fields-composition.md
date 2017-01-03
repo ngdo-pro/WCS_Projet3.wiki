@@ -21,10 +21,15 @@ field needs to be an email**))
 2. **Baptem**
     + **status** (purpose : to know if guests can still register themselves to a restaurant (Day-2 limit))
     + **date**
+    + **places** (how many places are left, defined by the restaurant owner in his service openings)
+
+3. **BaptemHasBaptised** (transition table many-to-many User-Baptem, renamed to be more meaningful)
+    + **userId**
+    + **baptemId**
 
 3. **BaptemHasGuest** (transition table many-to-many User-Baptem, renamed to be more meaningful)
     + **userId**
-    + **priceId**
+    + **baptemId**
     
 4. **Price** 
     + **value**
