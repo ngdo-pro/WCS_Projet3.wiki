@@ -20,6 +20,7 @@ field needs to be an email**))
     
 2. **Baptem**
     + **status** (purpose : to know if guests can still register themselves to a restaurant (Day-2 limit))
+    + **date**
 
 3. **BaptemHasGuest** (transition table many-to-many User-Baptem, renamed to be more meaningful)
     + **userId**
