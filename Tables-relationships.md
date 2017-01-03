@@ -1,10 +1,46 @@
 #Tables Relationships
 
 + **Baptem** 
-    + manyToOne with **User** (baptised, a member can buy many baptems)
-    + manyToOne with **Price** (price, a price affect all baptems)
-    + manyToOne with **ServiceOpening** ()
-    + manyToOne with **ServiceOpeningException**
+    + manyToMany with **User** (user, a member can be a part of many baptems)
+    + manyToOne with **Service** (service time, a service can have multiple baptems)
+    + oneToMany with **Payment** (payment, multiple payment can be made for one baptem)
      
 + **Restaurant**
     + manyToOne with **User** (owner of the restaurant, a member can have many restaurants)
+    + oneToMany with **MediaGallery** (pictures of a restaurant, many pictures can be uploaded by a restaurant)
+    + oneToMany with **ServiceOpening** (time slot, many service openings can be created by a single restaurant)
+    + oneToMany with **ServiceOpeningException** (time slot exception, many service opening exceptions can be created by a single restaurant)
+    
++ **User**
+    + manyToMany with **Baptem** (baptem, a baptem can have 1..n user)
+    + oneToMany with **Payment** (payment, many payments can be done by a single user)
+    + oneToMany with **Restaurant** (restaurant, many restaurants can be owned by a single user)
+    + oneToOne with **MediaGallery** (picture of a user, a user can have only one picture)
+
++ **ServiceOpening** 
+    + manyToOne with **Restaurant** (restaurant, a restaurant can have multiple service openings)
+    + manyToOne with **Service** (service time, a service can have multiple service openings)
+    
++ **ServiceOpeningException**
+    + manyToOne with **Restaurant** (restaurant, a restaurant can have multiple service opening exceptions)
+    + manyToOne with **Service** (service time, a service can have multiple service opening exceptions)
+    
++ **Service**
+    + oneToMany with **Baptem** (baptem, multiple baptems can have the same service)
+    + oneToMany with **ServiceOpening** (baptem, multiple service openings can have the same service)
+    + oneToMany with **ServiceOpeningException** (baptem, multiple service opening exceptions can have the same service)
+    
++ **Payment**
+    + manyToOne with **User** (user, a user can pay multiple times, for different products)
+    + manyToOne with **Baptem** (baptem, a baptem can have multiple payment if there are multiple baptised)
+    + oneToOne with **Transaction** (transaction-socgenactif, a transaction can have only one payment)
+    
++ **BlogCategory**
+    + oneToMany with **BlogPost** (post, many post can belong to a same category)
+    
++ **BlogPost**
+    + manyToOne with **BlogCategory** (category, a category can have many posts)
+    + manyToMany with **BlogTag** (tag, many tags can have many posts)
+    
++ **BlogTag**
+    + manyToMany with **BlogPost** (post, many posts can have many tags)

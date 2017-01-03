@@ -3,9 +3,8 @@
 1. **User** (extends FOSUserBundle, so all of the typical fields like 
 email, password, etc... are already created (**be careful : username 
 field needs to be an email**))
-    + **facebookId**
-    + **facebookAccessToken**
-    + **google** (we need to see how the google api works to define those fields)
+    + **facebook_api_fields**
+    + **google_api_fields** (we need to see how the google api works to define those fields)
     + **firstName**
     + **lastName**
     + **slug**
@@ -22,14 +21,6 @@ field needs to be an email**))
     + **status** (purpose : to know if guests can still register themselves to a restaurant (Day-2 limit))
     + **date**
     + **places** (how many places are left, defined by the restaurant owner in his service openings)
-
-3. **BaptemHasBaptised** (transition table many-to-many User-Baptem, renamed to be more meaningful)
-    + **userId**
-    + **baptemId**
-
-3. **BaptemHasGuest** (transition table many-to-many User-Baptem, renamed to be more meaningful)
-    + **userId**
-    + **baptemId**
     
 4. **Price** 
     + **value**
@@ -42,7 +33,7 @@ field needs to be an email**))
     + **name**
     + **description**
     + **openingDate** (when the restaurant opened)
-    + **adress** (only street adress, since there is a City Entity)
+    + **address** (only street address, since there is a City Entity)
     + **status** (must be validated by FoodAndYou before being "valid")
     + **webUrl**
     + **tripAdvisorUrl**
@@ -51,6 +42,8 @@ field needs to be an email**))
     + **phone2** (nullable)
     + **email**
     + **slug**
+    + **postalCode**
+    + **city**
 
 7. **Service**
     + **name**
@@ -70,27 +63,27 @@ field needs to be an email**))
 10. **ServiceOpeningException**
     + **date**
 
-11. **RestaurantGallery**
-    + **pictureName**
+11. **Media**
+    + **name**
     + **createdAt**
     + **lastUpdatedAt**
-
-12. **UserGallery**
-    + **pictureName**
-    + **createdAt**
-    + **lastUpdatedAt**
+    + **context**
+    + **type**
     
-13. **Payment**
+12. **Payment**
+    + **firstName**
+    + **lastName**
+    + **productName**
     + **status**
     + **confirmationSent**
     
-14. **Transation** (SocgenActif table, need to follow instructions)
+13. **Transaction** (SocgenActif table, need to follow documentation)
 
-15. **BlogCategory**
+14. **BlogCategory**
     + **name**
     + **slug**
     
-16. **BlogPost**
+15. **BlogPost**
     + **title**
     + **description**
     + **keywords**
@@ -100,6 +93,11 @@ field needs to be an email**))
     + **createdAt**
     + **lastUpdatedAt**
 
-17. **BlogTag**
+16. **BlogTag**
     + **title**
     + **slug**
+    
+17. **BaptemHasUser** (transition table for manyToMany relationship between Baptem and User)
+    + **userId**
+    + **baptemId**
+    + **role** 
