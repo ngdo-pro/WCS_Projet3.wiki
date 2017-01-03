@@ -62,6 +62,7 @@ field needs to be an email**))
     
 10. **ServiceOpeningException**
     + **date**
+    + **status**
 
 11. **Media**
     + **name**
