@@ -6,4 +6,4 @@
 * [How To Use](https://github.com/ngdo-pro/food_and_you/wiki/How-to-use)  
     * [Bower](https://github.com/ngdo-pro/food_and_you/wiki/Bower)
     * [Gulp](https://github.com/ngdo-pro/food_and_you/wiki/Gulp)
-* [Templates](https://github.com/ngdo-pro/food_and_you/wiki/How-to-use)
+* [Templates](https://github.com/ngdo-pro/food_and_you/wiki/Templates)
