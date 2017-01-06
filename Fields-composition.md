@@ -17,7 +17,7 @@ field needs to be an email**))
     + **participation**
     + **profession**
     
-2. **Baptem**
+2. **Baptism**
     + **status** (purpose : to know if guests can still register themselves to a restaurant (Day-2 limit))
     + **date**
     + **places** (how many places are left, defined by the restaurant owner in his service openings)
@@ -101,7 +101,7 @@ field needs to be an email**))
     + **title**
     + **slug**
     
-17. **BaptemHasUser** (transition table for manyToMany relationship between Baptem and User)
+17. **BaptismHasUser** (transition table for manyToMany relationship between Baptism and User)
     + **userId**
-    + **baptemId**
+    + **baptismId**
     + **role** 
