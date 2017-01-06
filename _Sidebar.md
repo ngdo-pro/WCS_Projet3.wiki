@@ -7,4 +7,4 @@
     * [Bower](https://github.com/ngdo-pro/food_and_you/wiki/Bower)
     * [Gulp](https://github.com/ngdo-pro/food_and_you/wiki/Gulp)
 * [Templates](https://github.com/ngdo-pro/food_and_you/wiki/Templates)
-    * [Homepage]https://github.com/ngdo-pro/food_and_you/wiki/Homepage)
+    * [Homepage](https://github.com/ngdo-pro/food_and_you/wiki/Homepage)
