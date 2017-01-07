@@ -1,1 +1,0 @@
-[![rsz_baptememobile-1.jpg](https://s23.postimg.org/drl3l151n/rsz_baptememobile_1.jpg)](https://postimg.org/image/td2f4zgzr/)
