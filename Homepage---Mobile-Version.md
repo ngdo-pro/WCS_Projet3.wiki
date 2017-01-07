@@ -1,1 +1,1 @@
-[![](https://s23.postimg.org/lk107mc2z/baptememobile_1.jpg)](https://postimg.org/image/5yjono04n/)
+[![rsz_baptememobile-1.jpg](https://s28.postimg.org/o9rbm6we5/rsz_baptememobile_1.jpg)](https://postimg.org/image/4f5a02h6h/)
