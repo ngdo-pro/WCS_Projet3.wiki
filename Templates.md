@@ -1,4 +1,4 @@
-This section will relate all templates used for the creation of the website:
+This section will relate all templates used for the creation of the project:
 
 * [Homepage](https://github.com/ngdo-pro/food_and_you/wiki/Homepage)
 * [Homepage - Mobile Version](https://github.com/ngdo-pro/food_and_you/wiki/Homepage---Mobile-Version)
