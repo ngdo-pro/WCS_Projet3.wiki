@@ -44,6 +44,7 @@
 + **Media**
     + manyToOne with **User** (user, a user can have many pictures)
     + manyToOne with **Restaurant** (restaurant, a restaurant can have many pictures)
+    + manyToMany with **BlogPost** (post, many posts can have many pictures)
     
 + **BlogCategory**
     + oneToMany with **BlogPost** (post, many post can belong to a same category)
@@ -51,6 +52,7 @@
 + **BlogPost**
     + manyToOne with **BlogCategory** (category, a category can have many posts)
     + manyToMany with **BlogTag** (tag, many tags can have many posts)
+    + manyToMany with **Media** (media, many pictures can have many posts)
     
 + **BlogTag**
     + manyToMany with **BlogPost** (post, many posts can have many tags)
