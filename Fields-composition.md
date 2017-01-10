@@ -18,7 +18,10 @@ field needs to be an email**))
     + **profession**
     
 2. **Baptism**
-    + **status** (purpose : to know if guests can still register themselves to a restaurant (Day-2 limit))
+    + **status** 
+        - _pending_ : waiting for payment confirmation 
+        - _open_ : people can still invite themselves as guest 
+        - _closed_ : people can't register as guest, because Day-2 limit has been reached)
     + **date**
     + **places** (how many places are left, defined by the restaurant owner in his service openings)
     
