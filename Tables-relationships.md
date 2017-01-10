@@ -3,13 +3,14 @@
 + **Baptism** 
     + manyToMany with **User** (user, a member can be a part of many baptisms)
     + manyToOne with **Service** (service time, a service can have multiple baptisms)
-    + oneToMany with **Payment** (payment, multiple payment can be made for one baptism)
+    + manyToOne with **Restaurant** (restaurant, a restaurant can have multiple baptisms)
      
 + **Restaurant**
     + manyToOne with **User** (owner of the restaurant, a member can have many restaurants)
     + oneToMany with **Media** (pictures of a restaurant, many pictures can be uploaded by a restaurant)
     + oneToMany with **ServiceOpening** (time slot, many service openings can be created by a single restaurant)
     + oneToMany with **ServiceOpeningException** (time slot exception, many service opening exceptions can be created by a single restaurant)
+    + oneToMany with **Baptism** (baptism, many baptisms can happen in the same restaurant)
     
 + **User**
     + manyToMany with **Baptism** (baptism, a baptism can have 1..n user)
@@ -32,7 +33,7 @@
     
 + **Payment**
     + manyToOne with **User** (user, a user can pay multiple times, for different products)
-    + manyToOne with **Baptism** (baptism, a baptism can have multiple payment if there are multiple baptised)
+    + oneToOne with **BaptismHasUser** (baptism and user, baptismHasUser has a payment attached)
     + oneToOne with **Transaction** (transaction-socgenactif, a transaction can have only one payment)
 
 + **Price**
