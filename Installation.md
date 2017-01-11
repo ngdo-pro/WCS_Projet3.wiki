@@ -15,3 +15,4 @@ In order to properly install the application, you need to enter the following co
 7. app/console doctrine:migrations:migrate - Carefull! do not use doctrine:schema:update ! This command is here to upload your local database without loosing older versions
 8. app/console doctrine:fixture:load - we created fixtures to start the project, with this command you can load them in your database
 9. change absolute paths in /src/Sogenactif/Api/params/pathfile to fit your files
+10. `chmod 755 /src/SogenactifBundle/Api/bin/* *`
