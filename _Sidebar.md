@@ -13,4 +13,5 @@
     * [Baptism of chef - Mobile](https://github.com/ngdo-pro/food_and_you/wiki/Baptism-of-chef---Mobile-version)
 * [Css & Sass]()  
     * [Css Naming Conventions]()
-    * [Sass/Scss]()
+    * [Sass]()
+    * [Sass-variables]()
