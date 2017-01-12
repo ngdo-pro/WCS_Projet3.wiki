@@ -12,5 +12,5 @@ In order to properly install the application, you need to enter the following co
 5. gulp
     + If gulp doesn't work, you need to : `sudo npm install gulp -g`
 6. app/console doctrine:database:create - you create your database, name doesn't matter
-7. app/console doctrine:migration:migrate - Carefull! do not use doctrine:schema:update ! This command is here to upload your local database without loosing older versions
-8. app/console doctrine:fixtures:load - we created fixtures to start the project, with this command you can load them in your database
+7. app/console doctrine:migrations:migrate - Carefull! do not use doctrine:schema:update ! This command is here to upload your local database without loosing older versions
+8. app/console doctrine:fixture:load - we created fixtures to start the project, with this command you can load them in your database
