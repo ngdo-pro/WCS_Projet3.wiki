@@ -15,3 +15,6 @@
     * [Css Naming Conventions](https://github.com/ngdo-pro/food_and_you/wiki/Css-naming-conventions)
     * [Sass](https://github.com/ngdo-pro/food_and_you/wiki/Sass)
     * [Sass-variables](https://github.com/ngdo-pro/food_and_you/wiki/Sass-variables)
+* [SogenActif](https://github.com/ngdo-pro/food_and_you/wiki/Sogenactif)
+    * [Request parameters](https://github.com/ngdo-pro/food_and_you/wiki/Request-parameters)
+    * [Response parameters](https://github.com/ngdo-pro/food_and_you/wiki/Response-array-parameters)
