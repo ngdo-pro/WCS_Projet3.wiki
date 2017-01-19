@@ -3,14 +3,12 @@
 ###In this project, we decided to use BEM naming conventions principles.
 Here is the synthax we chose : 
        
-    .MyBlock 
+    .myBlock 
   
-    .MyBlock--firstModifier 
+    .myBlock--firstModifier 
   
-    .MyBlock-oneElement 
+    .myBlock-oneElement 
   
-    .MyBlock-anotherElement--secondModifier 
+    .myBlock-anotherElement--secondModifier 
      
-Upper camel case is used for naming parent blocks  
-    
-Camel case is used for child blocks and modifiers
+Camel case is used for naming parent blocks, child blocks and modifiers
