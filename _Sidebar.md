@@ -11,7 +11,7 @@
     * [Homepage - Mobile](https://github.com/ngdo-pro/food_and_you/wiki/Homepage---Mobile-Version)
     * [Baptism of chef](https://github.com/ngdo-pro/food_and_you/wiki/Baptism-of-chef)
     * [Baptism of chef - Mobile](https://github.com/ngdo-pro/food_and_you/wiki/Baptism-of-chef---Mobile-version)
-    * [Our restaurants](https://github.com/ngdo-pro/food_and_you/wiki/Our-Restaurants)
+    * [Our Restaurants](https://github.com/ngdo-pro/food_and_you/wiki/Our-Restaurants)
 * [Css & Sass](https://github.com/ngdo-pro/food_and_you/wiki/Css-and-Sass)  
     * [Css Naming Conventions](https://github.com/ngdo-pro/food_and_you/wiki/Css-naming-conventions)
     * [Sass](https://github.com/ngdo-pro/food_and_you/wiki/Sass)
