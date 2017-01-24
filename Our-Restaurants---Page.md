@@ -1,1 +1,1 @@
-[![restaurants.jpg](https://i.imgsafe.org/72cda0c58f.jpg)
+[![restaurants.jpg](https://i.imgsafe.org/72cda0c58f.jpg)](https://i.imgsafe.org/72cda0c58f.jpg)
