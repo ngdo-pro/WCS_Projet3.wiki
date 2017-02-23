@@ -1,6 +1,6 @@
 #Css Naming Conventions
 
-###In this project, we decided to use BEM naming conventions principles.
+Our project include the use of BEM principles.
 Here is the synthax we chose : 
        
     .myBlock 
